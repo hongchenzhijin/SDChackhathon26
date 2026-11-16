@@ -1,24 +1,24 @@
 {
-  "retrievedAt": "2026-11-09T09:32:35.750Z",
+  "retrievedAt": "2026-11-16T09:20:39.158Z",
   "source": {
     "name": "Department of Statistics Malaysia via data.gov.my",
     "url": "https://data.gov.my/data-catalogue"
   },
   "labourForce": {
     "dataset": "lfs_month",
-    "lf": 17386,
-    "date": "2026-08-01",
+    "lf": 17402.7,
+    "date": "2026-09-01",
     "p_rate": 71,
     "u_rate": 2.9,
     "ep_ratio": 68.9,
-    "lf_outside": 7106,
-    "lf_employed": 16874.4,
-    "lf_unemployed": 511.6
+    "lf_outside": 7104,
+    "lf_employed": 16889.5,
+    "lf_unemployed": 513.2
   },
   "skillsUnderemployment": {
     "dataset": "lfs_qtr_sru_age",
-    "date": "2026-04-01",
-    "overallRate": 35.2,
-    "youth15to24Rate": 74.3
+    "date": "2026-07-01",
+    "overallRate": 35,
+    "youth15to24Rate": 64.1
   }
 }
