@@ -1,0 +1,486 @@
+{
+  "id": "2026-11-23",
+  "asOf": "2026-11-23",
+  "generatedAt": "2026-11-23T10:33:40.195Z",
+  "mode": "live",
+  "note": "Live snapshot built from public APIs at the time shown.",
+  "sources": [
+    {
+      "id": "hn",
+      "name": "Hacker News stories (Algolia HN Search API)",
+      "url": "https://hn.algolia.com/api",
+      "kind": "AI & tech discussion momentum",
+      "window": {
+        "recent": [
+          "2026-05-27",
+          "2026-11-23"
+        ],
+        "prior": [
+          "2025-11-28",
+          "2026-05-27"
+        ]
+      },
+      "totals": {
+        "recent": 1594586,
+        "prior": 1586989
+      }
+    },
+    {
+      "id": "arbeitnow",
+      "name": "Arbeitnow Job Board API",
+      "url": "https://www.arbeitnow.com/api/job-board-api",
+      "kind": "Live job postings (EU-focused, incl. remote)",
+      "postings": 1500,
+      "retrievedAt": "2026-11-23T10:33:40.195Z"
+    },
+    {
+      "id": "remotive",
+      "name": "Remotive Remote Jobs API",
+      "url": "https://remotive.com/api/remote-jobs",
+      "kind": "Live remote job postings (global)",
+      "postings": 16,
+      "retrievedAt": "2026-11-23T10:33:40.195Z"
+    },
+    {
+      "id": "wef",
+      "name": "World Economic Forum – Future of Jobs Report 2025",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+      "kind": "Baseline skill & job outlook (employer survey, 2025–2030)",
+      "published": "2025-01"
+    }
+  ],
+  "skills": {
+    "ai_literacy": {
+      "hn": {
+        "query": "\"AI tools\"",
+        "recent": 262,
+        "prior": 536
+      },
+      "jobs": {
+        "mentions": 132,
+        "total": 1477,
+        "share": 0.08937034529451592
+      }
+    },
+    "prompt_engineering": {
+      "hn": {
+        "query": "\"prompt engineering\"",
+        "recent": 36,
+        "prior": 125
+      },
+      "jobs": {
+        "mentions": 11,
+        "total": 1477,
+        "share": 0.007447528774542992
+      }
+    },
+    "machine_learning": {
+      "hn": {
+        "query": "\"machine learning\"",
+        "recent": 148,
+        "prior": 195
+      },
+      "jobs": {
+        "mentions": 73,
+        "total": 1477,
+        "share": 0.04942450914014895
+      }
+    },
+    "llm_engineering": {
+      "hn": {
+        "query": "\"AI agents\"",
+        "recent": 2714,
+        "prior": 3467
+      },
+      "jobs": {
+        "mentions": 159,
+        "total": 1477,
+        "share": 0.10765064319566689
+      }
+    },
+    "responsible_ai": {
+      "hn": {
+        "query": "\"AI safety\"",
+        "recent": 191,
+        "prior": 102
+      },
+      "jobs": {
+        "mentions": 79,
+        "total": 1477,
+        "share": 0.05348679756262695
+      }
+    },
+    "data_analysis": {
+      "hn": {
+        "query": "\"data analysis\"",
+        "recent": 40,
+        "prior": 73
+      },
+      "jobs": {
+        "mentions": 92,
+        "total": 1477,
+        "share": 0.06228842247799594
+      }
+    },
+    "statistics": {
+      "hn": {
+        "query": "\"statistics\"",
+        "recent": 128,
+        "prior": 165
+      },
+      "jobs": {
+        "mentions": 35,
+        "total": 1477,
+        "share": 0.023696682464454975
+      }
+    },
+    "data_engineering": {
+      "hn": {
+        "query": "\"data engineering\"",
+        "recent": 19,
+        "prior": 32
+      },
+      "jobs": {
+        "mentions": 95,
+        "total": 1477,
+        "share": 0.06431956668923494
+      }
+    },
+    "sql": {
+      "hn": {
+        "query": "\"SQL\"",
+        "recent": 435,
+        "prior": 637
+      },
+      "jobs": {
+        "mentions": 137,
+        "total": 1477,
+        "share": 0.0927555856465809
+      }
+    },
+    "python": {
+      "hn": {
+        "query": "\"Python\"",
+        "recent": 1478,
+        "prior": 2738
+      },
+      "jobs": {
+        "mentions": 163,
+        "total": 1477,
+        "share": 0.1103588354773189
+      }
+    },
+    "web_dev": {
+      "hn": {
+        "query": "\"web development\"",
+        "recent": 38,
+        "prior": 52
+      },
+      "jobs": {
+        "mentions": 144,
+        "total": 1477,
+        "share": 0.0974949221394719
+      }
+    },
+    "cloud": {
+      "hn": {
+        "query": "\"cloud computing\"",
+        "recent": 9,
+        "prior": 14
+      },
+      "jobs": {
+        "mentions": 175,
+        "total": 1477,
+        "share": 0.11848341232227488
+      }
+    },
+    "cybersecurity": {
+      "hn": {
+        "query": "\"cybersecurity\"",
+        "recent": 307,
+        "prior": 253
+      },
+      "jobs": {
+        "mentions": 38,
+        "total": 1477,
+        "share": 0.025727826675693975
+      }
+    },
+    "ux_design": {
+      "hn": {
+        "query": "\"UX design\"",
+        "recent": 10,
+        "prior": 13
+      },
+      "jobs": {
+        "mentions": 100,
+        "total": 1477,
+        "share": 0.06770480704129993
+      }
+    },
+    "iot": {
+      "hn": {
+        "query": "\"IoT\"",
+        "recent": 64,
+        "prior": 98
+      },
+      "jobs": {
+        "mentions": 108,
+        "total": 1477,
+        "share": 0.07312119160460392
+      }
+    },
+    "fintech": {
+      "hn": {
+        "query": "\"fintech\"",
+        "recent": 36,
+        "prior": 88
+      },
+      "jobs": {
+        "mentions": 100,
+        "total": 1477,
+        "share": 0.06770480704129993
+      }
+    },
+    "digital_marketing": {
+      "hn": {
+        "query": "\"digital marketing\"",
+        "recent": 1,
+        "prior": 7
+      },
+      "jobs": {
+        "mentions": 379,
+        "total": 1477,
+        "share": 0.25660121868652674
+      }
+    },
+    "spreadsheets": {
+      "hn": {
+        "query": "\"spreadsheet\"",
+        "recent": 107,
+        "prior": 167
+      },
+      "jobs": {
+        "mentions": 171,
+        "total": 1477,
+        "share": 0.11577522004062288
+      }
+    },
+    "renewable_energy": {
+      "hn": {
+        "query": "\"renewable energy\"",
+        "recent": 21,
+        "prior": 34
+      },
+      "jobs": {
+        "mentions": 30,
+        "total": 1477,
+        "share": 0.020311442112389978
+      }
+    },
+    "sustainability_reporting": {
+      "hn": {
+        "query": "\"sustainability\"",
+        "recent": 43,
+        "prior": 166
+      },
+      "jobs": {
+        "mentions": 73,
+        "total": 1477,
+        "share": 0.04942450914014895
+      }
+    },
+    "ev_tech": {
+      "hn": {
+        "query": "\"electric vehicle\"",
+        "recent": 20,
+        "prior": 32
+      },
+      "jobs": {
+        "mentions": 8,
+        "total": 1477,
+        "share": 0.005416384563303994
+      }
+    },
+    "precision_agriculture": {
+      "hn": {
+        "query": "\"agriculture\"",
+        "recent": 19,
+        "prior": 31
+      },
+      "jobs": {
+        "mentions": 19,
+        "total": 1477,
+        "share": 0.012863913337846988
+      }
+    },
+    "climate_data": {
+      "hn": {
+        "query": "\"climate change\"",
+        "recent": 106,
+        "prior": 95
+      },
+      "jobs": {
+        "mentions": 27,
+        "total": 1477,
+        "share": 0.01828029790115098
+      }
+    },
+    "health_informatics": {
+      "hn": {
+        "query": "\"healthcare\"",
+        "recent": 193,
+        "prior": 259
+      },
+      "jobs": {
+        "mentions": 90,
+        "total": 1477,
+        "share": 0.06093432633716994
+      }
+    },
+    "caregiving": {
+      "hn": null,
+      "jobs": {
+        "mentions": 84,
+        "total": 1477,
+        "share": 0.05687203791469194
+      }
+    },
+    "analytical_thinking": {
+      "hn": null,
+      "jobs": {
+        "mentions": 230,
+        "total": 1477,
+        "share": 0.15572105619498985
+      }
+    },
+    "creative_thinking": {
+      "hn": null,
+      "jobs": {
+        "mentions": 369,
+        "total": 1477,
+        "share": 0.24983073798239674
+      }
+    },
+    "resilience": {
+      "hn": null,
+      "jobs": {
+        "mentions": 774,
+        "total": 1477,
+        "share": 0.5240352064996615
+      }
+    },
+    "lifelong_learning": {
+      "hn": null,
+      "jobs": {
+        "mentions": 331,
+        "total": 1477,
+        "share": 0.22410291130670276
+      }
+    },
+    "leadership": {
+      "hn": null,
+      "jobs": {
+        "mentions": 550,
+        "total": 1477,
+        "share": 0.37237643872714965
+      }
+    },
+    "communication": {
+      "hn": null,
+      "jobs": {
+        "mentions": 915,
+        "total": 1477,
+        "share": 0.6194989844278944
+      }
+    },
+    "project_management": {
+      "hn": {
+        "query": "\"project management\"",
+        "recent": 55,
+        "prior": 83
+      },
+      "jobs": {
+        "mentions": 226,
+        "total": 1477,
+        "share": 0.15301286391333785
+      }
+    },
+    "teaching": {
+      "hn": {
+        "query": "\"edtech\"",
+        "recent": 16,
+        "prior": 26
+      },
+      "jobs": {
+        "mentions": 56,
+        "total": 1477,
+        "share": 0.037914691943127965
+      }
+    },
+    "customer_service": {
+      "hn": {
+        "query": "\"customer service\"",
+        "recent": 24,
+        "prior": 39
+      },
+      "jobs": {
+        "mentions": 176,
+        "total": 1477,
+        "share": 0.11916046039268788
+      }
+    },
+    "data_entry": {
+      "hn": {
+        "query": "\"data entry\"",
+        "recent": 14,
+        "prior": 24
+      },
+      "jobs": {
+        "mentions": 10,
+        "total": 1477,
+        "share": 0.006770480704129994
+      }
+    },
+    "cash_handling": {
+      "hn": null,
+      "jobs": {
+        "mentions": 0,
+        "total": 1477,
+        "share": 0
+      }
+    },
+    "bookkeeping": {
+      "hn": {
+        "query": "\"bookkeeping\"",
+        "recent": 19,
+        "prior": 18
+      },
+      "jobs": {
+        "mentions": 45,
+        "total": 1477,
+        "share": 0.03046716316858497
+      }
+    },
+    "admin_support": {
+      "hn": null,
+      "jobs": {
+        "mentions": 4,
+        "total": 1477,
+        "share": 0.002708192281651997
+      }
+    },
+    "graphic_production": {
+      "hn": {
+        "query": "\"graphic design\"",
+        "recent": 17,
+        "prior": 17
+      },
+      "jobs": {
+        "mentions": 52,
+        "total": 1477,
+        "share": 0.035206499661475966
+      }
+    }
+  }
+}
